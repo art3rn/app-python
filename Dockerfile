@@ -1,13 +1,7 @@
-FROM python:3.8-slim
-
+FROM python:3.14-slim
 WORKDIR /app
-
-COPY . /app
-
+COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
-
+COPY . .
 EXPOSE 5000
-
-ENV NAME=World
-
 CMD ["python", "app.py"]
