@@ -1,0 +1,1 @@
+To jest lokalna notatka testowa, która nie powinna trafić do obrazu Docker.
